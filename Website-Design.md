@@ -2,13 +2,11 @@
 
 After several great suggestions by each group member, the entire group ultimately decided on a specific typeface, colour palette, and web layout by voting on a created poll through the Messenger group chat. Below are the links for the suggestions for the web design.
 
-[Typefaces suggestions and guide](https://github.com/gyuden/mms142-groupd-2021/blob/main/design-pegs/typefaces.md)\
-[Colour Palette suggestions](https://github.com/gyuden/mms142-groupd-2021/blob/main/design-pegs/colour-palette.md)\
-[Web layout suggestions](https://github.com/gyuden/mms142-groupd-2021/blob/main/design-pegs/website-inspiration.md)
+[Typefaces suggestions and guide](https://github.com/gyuden/mms142-groupd-2021/blob/main/design-pegs/typefaces.md) || [Colour Palette suggestions](https://github.com/gyuden/mms142-groupd-2021/blob/main/design-pegs/colour-palette.md) || [Web layout suggestions](https://github.com/gyuden/mms142-groupd-2021/blob/main/design-pegs/website-inspiration.md)
 
+Choices for the following elements were the top picks from held polls. Here are the [poll results](https://github.com/gyuden/mms142-groupd-2021/blob/main/design-pegs/poll-results.md).  
 
-## Choices for the following elements were the top picks from held polls.
-Here are the [poll results](https://github.com/gyuden/mms142-groupd-2021/blob/main/design-pegs/poll-results.md)  
+***
 
 ## Colour Palette
 ### Palette #6
@@ -26,15 +24,14 @@ HTML Color Codes from (https://html-color-codes.info/colors-from-image/)
 15 - #F3F5E8
 
 ***
+
 ## Typefaces/Fonts
 
-## Headings
-### Archivo (for headers, etc.)
+### Heading – Archivo (for headers, etc.)
 ![archivo](https://assets.awwwards.com/awards/gallery/2021/08/archivo.jpg)\
 https://fonts.google.com/specimen/Archivo?query=archivo&preview.text=Digital%20Fashion&preview.text_type=custom
 
-## Body
-### Inter
+### Body – Inter
 ![inter](https://user-images.githubusercontent.com/69533811/144833322-9a53427e-9edc-4946-801f-4f5619019d9b.PNG)\
 https://fonts.google.com/specimen/Inter
 
