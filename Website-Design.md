@@ -1,3 +1,12 @@
+## Website Design Suggestions
+
+After several great suggestions by each group member, the entire group ultimately decided on a specific typeface, colour palette, and web layout by voting on a created poll through the Messenger group chat. Below are the suggestions for the web design.
+
+[Typefaces suggestions](https://github.com/gyuden/mms142-groupd-2021/blob/main/design-pegs/typefaces.md)\
+[Colour Palette suggestions](https://github.com/gyuden/mms142-groupd-2021/blob/main/design-pegs/colour-palette.md)\
+[Web layout suggestions](https://github.com/gyuden/mms142-groupd-2021/blob/main/design-pegs/website-inspiration.md)
+
+
 ## Choices for the following elements were the top picks from held polls.
 Here are the [poll results](https://github.com/gyuden/mms142-groupd-2021/blob/main/design-pegs/poll-results.md)  
 
