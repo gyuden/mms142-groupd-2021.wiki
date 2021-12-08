@@ -1,9 +1,35 @@
-## Colour Palette
+## Choices for the following elements were the top picks from held polls.
+Here are the [poll results](https://github.com/gyuden/mms142-groupd-2021/blob/main/design-pegs/poll-results.md)  
 
+## Colour Palette
+### Palette #6
+![Palette 6](https://i.pinimg.com/564x/f0/7b/e5/f07be5f07f2b3bc09debfaaa5b733ce9.jpg)
+
+HTML Color Codes from (https://html-color-codes.info/colors-from-image/)
+
+0 - #0B3039\
+3 - #294352\
+4 - #6F5771\
+5 - #B06583\
+6 - #D58097\
+8 - #E6B5B8\
+10 - #EBDDD0\
+15 - #F3F5E8
 
 ***
 ## Typefaces/Fonts
 
+#Headings
+### Archivo (for headers, etc.)
+![archivo](https://assets.awwwards.com/awards/gallery/2021/08/archivo.jpg)\
+https://fonts.google.com/specimen/Archivo?query=archivo&preview.text=Digital%20Fashion&preview.text_type=custom
+
+#Body
+### Inter
+![inter](https://user-images.githubusercontent.com/69533811/144833322-9a53427e-9edc-4946-801f-4f5619019d9b.PNG)\
+https://fonts.google.com/specimen/Inter
 
 ***
 ## Layout
+### Website Layout 1
+![Wesbite 1](https://marketplace.canva.com/EAEvfbYJlLs/1/0/1600w/canva-light-blue-simple-light-app-download-website-uKwx5OKtXZU.jpg)
