@@ -1,4 +1,4 @@
-## Website Design Suggestions
+# Website Design Suggestions
 
 After several great suggestions by each group member, the entire group ultimately decided on a specific typeface, colour palette, and web layout by voting on a created poll through the Messenger group chat. Below are the links for the suggestions for the web design.
 
@@ -28,12 +28,12 @@ HTML Color Codes from (https://html-color-codes.info/colors-from-image/)
 ***
 ## Typefaces/Fonts
 
-# Headings
+## Headings
 ### Archivo (for headers, etc.)
 ![archivo](https://assets.awwwards.com/awards/gallery/2021/08/archivo.jpg)\
 https://fonts.google.com/specimen/Archivo?query=archivo&preview.text=Digital%20Fashion&preview.text_type=custom
 
-# Body
+## Body
 ### Inter
 ![inter](https://user-images.githubusercontent.com/69533811/144833322-9a53427e-9edc-4946-801f-4f5619019d9b.PNG)\
 https://fonts.google.com/specimen/Inter
