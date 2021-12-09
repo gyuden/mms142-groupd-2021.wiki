@@ -70,7 +70,7 @@ https://fonts.google.com/specimen/Epilogue
 Suggestions were made to add a favicon and hover feature for the navigation bar. Hovering the text will change the color.
 
 ### Favicon
-![favicon]()
+![favicon](https://github.com/gyuden/mms142-groupd-2021/blob/main/embeds/favicon3-02.png)
 ### Hover 
-![hover](https://github.com/gyuden/mms142-groupd-2021/blob/main/images/hover.PNG)
+![hover](https://github.com/gyuden/mms142-groupd-2021/blob/main/images/navbar%20hover.png)
 
