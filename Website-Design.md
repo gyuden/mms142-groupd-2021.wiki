@@ -39,3 +39,38 @@ https://fonts.google.com/specimen/Inter
 ## Layout
 ### Website Layout 1
 ![Wesbite 1](https://marketplace.canva.com/EAEvfbYJlLs/1/0/1600w/canva-light-blue-simple-light-app-download-website-uKwx5OKtXZU.jpg)
+
+
+
+***
+# The Final Touches 
+
+After several revisions and deliberation through the messenger group chat, the group decided to change the color theme, the typeface for the heading, and added elements for the website. 
+
+***
+
+## New Colour Palette
+For the colour palette, we picked on a color scheme that has more contrast and vibrant colors. \
+![new colour palette](https://github.com/gyuden/mms142-groupd-2021/blob/main/images/digital%20fashion%20colour%20palette.png)
+
+
+***
+
+## Typefaces/Fonts
+### New Heading - Epilogue
+The typeface for the body remained the same. The heading was changed to Epilogue (800). \
+![epilogue](https://github.com/gyuden/mms142-groupd-2021/blob/main/images/epilogue.PNG) \
+https://fonts.google.com/specimen/Epilogue 
+
+
+***
+
+## Added Elements
+
+Suggestions were made to add a favicon and hover feature for the navigation bar. Hovering the text will change the color.
+
+### Favicon
+![favicon]()
+### Hover 
+![hover](https://github.com/gyuden/mms142-groupd-2021/blob/main/images/hover.PNG)
+
