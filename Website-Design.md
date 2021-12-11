@@ -8,7 +8,7 @@ Choices for the following elements were the top picks from held polls. Here are 
 
 There were also additional suggestions made when we were nearing our completion stage. We considered adding these in our documentation given that we believe each of our suggestions contributed much to creating our final output.
 
-![suggestions](https://scontent.fbag1-2.fna.fbcdn.net/v/t1.15752-9/p206x206/264174299_422876286227296_579712662853529773_n.png?_nc_cat=107&ccb=1-5&_nc_sid=aee45a&_nc_ohc=t3rFefQQcy8AX_HhG3E&_nc_ht=scontent.fbag1-2.fna&oh=21a72e16cfffbb96eb13918810d665dd&oe=61DBBBD8)     
+![suggestions](https://www.facebook.com/messenger_media/?thread_id=4556879924419999&attachment_id=422876282893963&message_id=mid.%24gABAwdUkt3Z-D2X8S-F9qDnED_3B7)     
 
 ***
 
