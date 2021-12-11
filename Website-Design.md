@@ -8,7 +8,7 @@ Choices for the following elements were the top picks from held polls. Here are 
 
 There were also additional suggestions made when we were nearing our completion stage. We considered adding these in our documentation given that we believe each of our suggestions contributed much to creating our final output.
 
-![suggestions](https://www.facebook.com/messenger_media/?thread_id=4556879924419999&attachment_id=422876282893963&message_id=mid.%24gABAwdUkt3Z-D2X8S-F9qDnED_3B7)     
+![suggestions](https://github.com/gyuden/mms142-groupd-2021/blob/main/images/mms142-groupD-2021-suggestions.png)     
 
 ***
 
