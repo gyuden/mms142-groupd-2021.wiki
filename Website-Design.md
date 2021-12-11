@@ -4,7 +4,11 @@ After several great suggestions by each group member, the entire group ultimatel
 
 [Typefaces suggestions and guide](https://github.com/gyuden/mms142-groupd-2021/blob/main/design-pegs/typefaces.md) || [Colour Palette suggestions](https://github.com/gyuden/mms142-groupd-2021/blob/main/design-pegs/colour-palette.md) || [Web layout suggestions](https://github.com/gyuden/mms142-groupd-2021/blob/main/design-pegs/website-inspiration.md)
 
-Choices for the following elements were the top picks from held polls. Here are the [poll results](https://github.com/gyuden/mms142-groupd-2021/blob/main/design-pegs/poll-results.md).  
+Choices for the following elements were the top picks from held polls. Here are the [poll results](https://github.com/gyuden/mms142-groupd-2021/blob/main/design-pegs/poll-results.md).
+
+There were also additional suggestions made when we were nearing our completion stage. We considered adding these in our documentation given that we believe each of our suggestions contributed much to creating our final output.
+
+![suggestions](C:\Users\ACER\Downloads\264174299_422876286227296_579712662853529773_n.png)     
 
 ***
 
